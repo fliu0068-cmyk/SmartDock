@@ -119,8 +119,10 @@
         <el-form-item label="截止日期">
           <el-date-picker v-model="form.deadline" type="date" value-format="YYYY-MM-DD" class="form-full" />
         </el-form-item>
-        <el-form-item label="目标成员" prop="assigneeUserIds" required>
+        <el-form-item label="目标成员">
           <!-- 2026-10-30 题7（方案A）：搜姓名勾人，不再让人背数字 ID；底层仍提交 userId 数组 -->
+          <!-- 修复：原 prop="assigneeUserIds" required 校验的是 form.assigneeUserIds（不存在），
+               而实际选人绑的是 assigneeIds ref，提交时 save() 已手动校验，故移除该 required -->
           <el-select
             v-model="assigneeIds"
             class="mission-assignee"
