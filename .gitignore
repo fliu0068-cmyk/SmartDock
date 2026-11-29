@@ -48,3 +48,6 @@ frontend/data/
 .workbuddy/
 # 代码审查工具（mimosa）会往项目根/子目录写 finding ledger 与 hook 状态，非源码
 .mimosa/
+
+# 本地运行环境文件（含本机密钥），不提交
+.local/

@@ -30,3 +30,17 @@ Frontend:
 
 Third-party trademark notices: MinIO, PostgreSQL, Redis and Docker are
 trademarks of their respective owners and are not affiliated with this project.
+
+======================================================================
+Fork modifications (this fork)
+
+This repository is a fork of https://github.com/ck-ys/SmartDock (Apache-2.0).
+Modifications:
+
+  - frontend fix: remove invalid `assigneeUserIds` required prop from the mission
+    form (actual binding is `assigneeIds`; save() validates manually)
+  - reproduction notes under notes/
+
+The original copyright and license notices above are retained. This fork does not
+claim original authorship of the upstream project.
+
